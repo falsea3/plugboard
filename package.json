@@ -19,6 +19,6 @@
     "frontend:e2e": "npm --workspace @plugboard/desktop-frontend run e2e"
   },
   "devDependencies": {
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
